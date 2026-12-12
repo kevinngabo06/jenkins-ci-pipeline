@@ -5,7 +5,7 @@ pipeline {
         stage('Build') {
             steps {
                 echo 'Task: Build the code and package it into an artefact.'
-                echo 'Tool: Maven (build automation tool for java)'
+                echo 'Tool: Maven (build automation tool)'
             }
         }
 
